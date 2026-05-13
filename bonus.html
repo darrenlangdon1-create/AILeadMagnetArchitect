@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIP EXCLUSIVE: AI Lead Magnets Architect + $1,283 Bonus Vault</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-red: #d90429;
+            --primary-blue: #03045e;
+            --yellow-btn: #ffc300;
+            --white: #ffffff;
+            --glass-dark: rgba(0, 0, 0, 0.75);
+            --accent-green: #00f5d4;
+        }
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background: linear-gradient(135deg, #780206 0%, #061161 100%);
+            background-attachment: fixed;
+            color: var(--white); 
+            margin: 0; 
+            padding: 0;
+            line-height: 1.7; 
+        }
+        
+        /* STICKY HEADER WITH PHOTO */
+        .header-sticky { 
+            position: sticky; 
+            top: 0; 
+            background: #000; 
+            border-bottom: 2px solid var(--yellow-btn); 
+            z-index: 1000; 
+            padding: 10px 0; 
+            text-align: center; 
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+        }
+        .header-sticky .inner {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+        .header-sticky img { 
+            width: 45px; 
+            height: 45px;
+            border-radius: 50%; 
+            border: 2px solid var(--yellow-btn); 
+            object-fit: cover;
+        }
+        .header-sticky span {
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.95rem;
+        }
+
+        .container { max-width: 1050px; margin: 0 auto; padding: 20px; }
+        
+        /* HERO SECTION */
+        .hero { text-align: center; padding: 60px 20px; }
+        h1 { font-size: 3.5rem; font-weight: 900; line-height: 1.1; margin-bottom: 20px; text-transform: uppercase; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); }
+        .sub-hero { font-size: 1.4rem; color: #f1f1f1; margin-bottom: 30px; }
+
+        .timer-wrap { 
+            background: rgba(0,0,0,0.8); 
+            border: 2px solid var(--white); 
+            border-radius: 12px; 
+            padding: 20px 40px; 
+            display: inline-block; 
+            margin: 20px 0;
+        }
+        #timer { font-size: 3.8rem; font-weight: 900; font-family: 'Courier New', monospace; letter-spacing: 5px; }
+
+        .cta-btn { 
+            display: inline-block; 
+            padding: 22px 55px; 
+            background: var(--yellow-btn); 
+            color: #000; 
+            text-decoration: none; 
+            font-weight: 900; 
+            border-radius: 10px; 
+            font-size: 1.6rem; 
+            text-transform: uppercase; 
+            transition: 0.3s;
+            margin-top: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
+        .cta-btn:hover { background: #eab308; transform: translateY(-3px); }
+
+        .scroll-text { color: #60a5fa; margin-top: 20px; font-weight: bold; text-transform: uppercase; letter-spacing: 2px; }
+
+        /* ADVANTAGE SECTION - TIDIED & JUSTIFIED */
+        .v-box { 
+            background: rgba(255,255,255,0.08); 
+            backdrop-filter: blur(15px);
+            border-radius: 25px; 
+            padding: 50px; 
+            margin: 50px 0; 
+            border: 1px solid rgba(255,255,255,0.1); 
+        }
+        .advantage-card {
+            background: rgba(0,0,0,0.4);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-left: 5px solid var(--accent-green);
+            text-align: justify;
+        }
+        .advantage-card strong {
+            display: block;
+            font-size: 1.25rem;
+            margin-bottom: 8px;
+            color: var(--yellow-btn);
+            text-align: left;
+        }
+
+        /* PRODUCT INFO */
+        .product-img { width: 100%; border-radius: 15px; margin: 30px 0; border: 1px solid rgba(255,255,255,0.2); }
+
+        /* BONUS GRID - TIDIED & JUSTIFIED */
+        .bonus-grid { 
+            display: grid; 
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 25px; 
+            margin: 60px 0; 
+        }
+        .bonus-card { 
+            background: var(--glass-dark); 
+            border-radius: 20px; 
+            padding: 35px 25px; 
+            border: 1px solid rgba(255,255,255,0.1); 
+            position: relative;
+            text-align: center;
+            transition: 0.4s;
+            min-height: 380px;
+            display: flex;
+            flex-direction: column;
+        }
+        .bonus-card:hover { border-color: var(--yellow-btn); transform: translateY(-10px); }
+        .bonus-card h3 { font-size: 1.4rem; margin-top: 35px; min-height: 65px; display: flex; align-items: center; justify-content: center; }
+        .bonus-card p { text-align: justify; font-size: 0.95rem; opacity: 0.95; flex-grow: 1; }
+        .val-badge { position: absolute; top: 20px; right: 20px; background: var(--yellow-btn); color: #000; padding: 6px 12px; border-radius: 6px; font-weight: 900; font-size: 0.85rem; }
+
+        /* RECAP TABLE */
+        .value-table { width: 100%; border-collapse: collapse; margin: 30px 0; background: rgba(0,0,0,0.3); border-radius: 15px; overflow: hidden; }
+        .value-table td { padding: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .value-table .price { text-align: right; font-weight: bold; color: var(--yellow-btn); }
+
+        /* FAQ */
+        .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 40px; }
+        .faq-item { background: rgba(0,0,0,0.4); padding: 25px; border-radius: 12px; border-top: 3px solid var(--yellow-btn); text-align: left; }
+        .faq-item h4 { color: var(--yellow-btn); margin-top: 0; }
+
+        footer { text-align: center; padding: 60px 20px; background: rgba(0,0,0,0.8); margin-top: 100px; }
+        .legal a { color: #ccc; text-decoration: none; margin: 0 15px; }
+
+        @media (max-width: 992px) { .bonus-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 768px) { 
+            .bonus-grid, .faq-grid { grid-template-columns: 1fr; }
+            h1 { font-size: 2.3rem; }
+            #timer { font-size: 2.5rem; }
+            .v-box { padding: 30px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header-sticky">
+    <div class="inner">
+        <img src="https://imgallery.llsvr.com/hemel761.695364b3c19c2.jpg" alt="Darren">
+        <span>⚡ EXCLUSIVE 10X PROFIT SYSTEM BUNDLE – CLAIM YOURS NOW ⚡</span>
+    </div>
+</div>
+
+<div class="hero">
+    <div class="container">
+        <h1>THE ULTIMATE AI LIST-BUILDING <br>SPEED ENGINE</h1>
+        <p class="sub-hero">One Secret Prompt + Our $1,283 Bonus Infrastructure = Unlimited Leads & Commissions On Autopilot.</p>
+        
+        <div class="timer-wrap">
+            <p style="margin-top: 0; font-weight: 800; text-transform: uppercase;">Price Jumps Again In:</p>
+            <div id="timer">00:00:00:00</div>
+            <p style="margin-bottom: 0; font-size: 0.8rem; opacity: 0.7; letter-spacing: 6px; margin-top: 10px;">DAYS : HRS : MINS : SECS</p>
+        </div>
+
+        <br>
+        <a href="https://warriorplus.com/o2/a/c6t6s7m/0" class="cta-btn">➔ Claim Your 10x Profit System Plus Bonuses</a>
+        <p class="scroll-text">👇 scroll down to see the exclusive 10X profit system bonuses</p>
+    </div>
+</div>
+
+<div class="container">
+    
+    <!-- ADVANTAGE SECTION IN BONUS ORDER -->
+    <div class="v-box">
+        <h2 style="text-align:center; text-transform: uppercase; font-size: 2.2rem; margin-top: 0;">The Speed & Scale Advantage</h2>
+        <p style="text-align:center; font-size: 1.1rem; margin-bottom: 35px;">Here is how this entire system transforms your business:</p>
+        
+        <div class="advantage-card">
+            <strong>🌐 Unlimited Free Traffic (Bonus #1)</strong>
+            No more expensive ads. You'll learn the specific 2026 algorithms that send high-intent buyers from TikTok, Reels, and Threads directly to your new AI magnets. Stop chasing leads and start attracting them for free.
+        </div>
+
+        <div class="advantage-card">
+            <strong>🚀 Breakthrough 60-Second Execution</strong>
+            While others spend weeks writing a single guide, you will be deploying professional assets in seconds. This allows you to test more niches and scale what works instantly. Speed is the ultimate competitive advantage in 2026.
+        </div>
+
+        <div class="advantage-card">
+            <strong>💰 Strategic Monetization (Bonus #3)</strong>
+            Most people build a list and then "hope" they buy. Our system pre-sells the offer inside the lead magnet and uses a "First $100" funnel to pay for your business costs immediately. Turn every lead into a potential instant commission.
+        </div>
+
+        <div class="advantage-card">
+            <strong>🤖 Virtual Assistant Level Automation (Bonus #6)</strong>
+            Stop doing the grunt work. Learn to turn AI into your 24/7 staff that manages your emails, blogs, and sales pages while you sleep. This bonus ensures you build a business that gives you freedom, not another 9-to-5 job.
+        </div>
+    </div>
+
+    <!-- CORE PRODUCT -->
+    <div class="v-box">
+        <h2 style="text-transform: uppercase;">Inside AI Lead Magnets Architect</h2>
+        <img src="https://imgallery.llsvr.com/hemel761.6a03f593af30f.jpeg" class="product-img">
+        
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; text-align: left;">
+            <div class="bonus-card" style="min-height: auto; padding: 25px;">
+                <span class="val-badge">$97 VALUE</span>
+                <h4>Secret Master Prompt</h4>
+                <p>The "brain" of the operation. Generates formatted, high-converting assets with one copy-paste action across any niche.</p>
+            </div>
+            <div class="bonus-card" style="min-height: auto; padding: 25px;">
+                <span class="val-badge">$54 VALUE</span>
+                <h4>Mastery Video Lessons</h4>
+                <p>Comprehensive walkthroughs and case studies showing you exactly how to package and use your AI assets for profit.</p>
+            </div>
+        </div>
+        <img src="https://imgallery.llsvr.com/hemel761.6a03f59bb337b.jpeg" class="product-img">
+    </div>
+
+    <!-- BONUS VAULT - JUSTIFIED -->
+    <h2 style="text-align:center; text-transform: uppercase; font-size: 2.8rem; margin-top: 80px;">Darren's $1,132 Custom Bonus Vault</h2>
+    
+    <div class="bonus-grid">
+        <div class="bonus-card">
+            <span class="val-badge">$197 VALUE</span>
+            <h3>1. The Traffic-to-Lead 7-Day Sprint</h3>
+            <p>Our 6,000-word traffic bible. Learn to siphon thousands of leads from organic social media for $0 using the latest algorithms on Reels and Threads.</p>
+        </div>
+        <div class="bonus-card">
+            <span class="val-badge">$147 VALUE</span>
+            <h3>2. Squeeze Page Swipe File</h3>
+            <p>10 high-converting landing page templates specifically built for AI-generated freebies. Optimized for maximum mobile and desktop conversion rates.</p>
+        </div>
+        <div class="bonus-card">
+            <span class="val-badge">$197 VALUE</span>
+            <h3>3. The 'First $100' Lead Funnel Blueprint</h3>
+            <p>The "Immediate Profit" strategy. How to turn a subscriber into a buyer in under 15 minutes using strategically placed affiliate "bridge" offers.</p>
+        </div>
+        <div class="bonus-card">
+            <span class="val-badge">$197 VALUE</span>
+            <h3>4. AI Side Hustle Accelerator</h3>
+            <p>Practical course on turning AI skills into digital products, content, and online assets. Perfect for beginners looking to build a business from scratch.</p>
+        </div>
+        <div class="bonus-card">
+            <span class="val-badge">$197 VALUE</span>
+            <h3>5. AI Turbo Creator</h3>
+            <p>The workflow of the pros. How to build entire online presence engines—blogs, emails, and landing pages—using the latest AI automation tools.</p>
+        </div>
+        <div class="bonus-card">
+            <span class="val-badge">$197 VALUE</span>
+            <h3>6. PassiveProfit AI</h3>
+            <p>Your Virtual Assistant blueprint. Automate your sales funnels, blogs, and ebooks on autopilot using ChatGPT, Canva, Notion, and Zapier.</p>
+        </div>
+    </div>
+
+    <!-- RECAP & PRICE -->
+    <div class="v-box" style="border: 3px solid var(--yellow-btn);">
+        <h2 style="text-align: center; text-transform: uppercase; color: var(--yellow-btn);">Total Package Value Recap</h2>
+        <table class="value-table">
+            <tr><td>AI Lead Magnets Architect (Master System)</td><td class="price">$151.00</td></tr>
+            <tr><td>Darren's Custom Bonus Vault (Bonuses 1-6)</td><td class="price">$1,132.00</td></tr>
+            <tr style="font-size: 1.5rem; background: rgba(255,255,255,0.1);"><td><strong>TOTAL REAL WORLD VALUE</strong></td><td class="price">$1,283.00</td></tr>
+        </table>
+        <h3 style="text-align:center; font-size: 2.2rem;">Today's Price: <span style="color: var(--yellow-btn);">$12.95</span></h3>
+    </div>
+
+    <!-- FAQ -->
+    <div class="v-box">
+        <h2 style="text-align:center; text-transform: uppercase; margin-top: 0;">Master FAQ</h2>
+        <div class="faq-grid">
+            <div class="faq-item">
+                <h4>Q: How do I claim the bonuses?</h4>
+                <p>They are automatically delivered inside your WarriorPlus account on the receipt page after purchase.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Q: Do I need a paid AI account?</h4>
+                <p>No. These prompts work perfectly with free AI tools like ChatGPT 3.5 or Claude Free.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Q: Is there a guarantee?</h4>
+                <p>Yes. You are protected by a 14-day, no-questions-asked money-back guarantee.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Q: How long is this price available?</h4>
+                <p>This is a Dimesale. The price increases every 6 hours and will reach its final price on May 18th.</p>
+            </div>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin-bottom: 80px;">
+        <a href="https://warriorplus.com/o2/a/c6t6s7m/0" class="cta-btn">➔ Claim Your 10x Profit System Plus Bonuses</a>
+    </div>
+
+</div>
+
+<footer>
+    <div class="legal">
+        <a href="#">Privacy Policy</a> | <a href="#">Terms</a> | <a href="#">Disclaimer</a> | <a href="#">Support</a>
+    </div>
+    <p style="margin-top: 25px; opacity: 0.6;">Powered by <a href="https://warriorplus.com/o2/a/lxkhm7g/0" style="color:#fff;">Bonus Builder AI</a></p>
+    <p>&copy; 2026 Darren Langdon.</p>
+</footer>
+
+<script>
+    const countDownDate = new Date("May 17, 2026 23:59:00").getTime();
+    const x = setInterval(function() {
+        const now = new Date().getTime();
+        const distance = countDownDate - now;
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+        const d = days < 10 ? "0" + days : days;
+        const h = hours < 10 ? "0" + hours : hours;
+        const m = minutes < 10 ? "0" + minutes : minutes;
+        const s = seconds < 10 ? "0" + seconds : seconds;
+        document.getElementById("timer").innerHTML = d + ":" + h + ":" + m + ":" + s;
+        if (distance < 0) { clearInterval(x); document.getElementById("timer").innerHTML = "00:00:00:00"; }
+    }, 1000);
+</script>
+</body>
+</html>
